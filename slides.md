@@ -36,6 +36,7 @@ Negativity-Controlled Generation
 
 <div class="title-author">Runlong Liao, Baiyu Su, Lizhang Chen, Qiang Liu</div>
 <div class="title-affiliation">UT Austin</div>
+<div class="title-video"><a href="https://www.youtube.com/watch?v=rxpk1h9rJVc" target="_blank" rel="noopener">▶ Talk at the Simons Institute</a></div>
 
 <style>
 .title-author {
@@ -51,6 +52,20 @@ Negativity-Controlled Generation
   font-size: 0.92rem;
   font-weight: 500;
   letter-spacing: 0.01em;
+}
+.title-video {
+  margin-top: 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.title-video a {
+  color: #3156b3;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(49, 86, 179, 0.35);
+}
+.title-video a:hover {
+  border-bottom-color: #3156b3;
 }
 </style>
 
