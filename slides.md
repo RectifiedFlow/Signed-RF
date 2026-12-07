@@ -34,8 +34,8 @@ themeConfig:
 
 Negativity-Controlled Generation
 
-<div class="title-author">Qiang Liu</div>
-<div class="title-affiliation">UT Austin &amp; Microsoft</div>
+<div class="title-author">Runlong Liao, Baiyu Su, Lizhang Chen, Qiang Liu</div>
+<div class="title-affiliation">UT Austin</div>
 
 <style>
 .title-author {
