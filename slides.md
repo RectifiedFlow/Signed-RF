@@ -2021,18 +2021,18 @@ The guarantee follows the sign of $w$: avoiding a negative-reward region require
 
 ---
 
-# Follow-up: SIFR, Signed Flow for RL
+# Follow-up: <span style="color:#76B900">SIFR</span>, Signed Flow for RL
 
 <div class="h-4"></div>
 
-**SIFR: Stable Signed Flow Reinforcement** &nbsp;·&nbsp; [arXiv:2611.09175](https://arxiv.org/abs/2611.09175)
+<b><span style="color:#76B900">SIFR</span>: Stable Signed Flow Reinforcement</b> &nbsp;·&nbsp; [arXiv:2611.09175](https://arxiv.org/abs/2611.09175)
 
 <div class="h-2"></div>
 
 - Reward fine-tuning of flow models: promote high-reward samples and suppress low-reward ones.
 - **Signed advantages** replace the positive reward weights and supply the missing unfitting signal.
 - A constraint on the velocity drift from a reference model keeps many rounds of updates stable.
-- Validated on SD3.5 Medium (2.5B) and FLUX.2 Klein (9B), and **scaled to Cosmos 3 Super Text2Image (64B)**.
+- Validated on SD3.5 Medium (2.5B) and FLUX.2 Klein (9B), and <b style="color:#76B900">scaled to Cosmos 3 Super Text2Image (64B)</b>.
 
 <!--
 [Sources]
