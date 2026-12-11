@@ -442,13 +442,13 @@ class: ot-bridge-slide
 </div>
 
 <figure class="ot-paper-shot">
-  <figcaption>Wang, Xu, Liu & Zhou (2026) · arXiv:2608.02487</figcaption>
-  <div class="ot-paper-crop">
+  <figcaption><a href="https://arxiv.org/abs/2608.02487" target="_blank" rel="noopener">Wang, Xu, Liu & Zhou (2026) · arXiv:2608.02487</a></figcaption>
+  <a class="ot-paper-crop" href="https://arxiv.org/abs/2608.02487" target="_blank" rel="noopener">
     <BaseImg
       src="figures/paper/c-rectified-flow-paper.png"
       alt="Title and author list of Computational and Statistical Guarantees of the c-Rectified Flow"
     />
-  </div>
+  </a>
 </figure>
 
 <style>
@@ -480,6 +480,7 @@ class: ot-bridge-slide
   text-align: center;
 }
 .ot-paper-crop {
+  display: block;
   height: 230px;
   overflow: hidden;
   border: 1px solid #d6dce8;
@@ -501,6 +502,14 @@ class: ot-bridge-slide
   font-style: normal;
   font-weight: 400;
   line-height: 1.1;
+}
+.ot-paper-shot figcaption a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(49, 87, 200, 0.35);
+}
+.ot-paper-shot figcaption a:hover {
+  border-bottom-color: #3157c8;
 }
 </style>
 
@@ -1841,7 +1850,7 @@ One framework — the negative branch is whatever you must avoid: a region, a da
 
 <div class="mt-1" style="font-size: 0.76em; color: #536073; text-align: center;">
 
-solid = Euler &nbsp;·&nbsp; dashed = second-order &nbsp;·&nbsp; one 320-epoch backbone, every guidance scale swept, best-FID protocol
+one 320-epoch backbone, every guidance scale swept, best-FID protocol
 
 </div>
 
