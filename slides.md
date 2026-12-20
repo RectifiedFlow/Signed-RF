@@ -36,7 +36,7 @@ Negativity-Controlled Generation
 
 <div class="title-author">Runlong Liao, Baiyu Su, Lizhang Chen, Qiang Liu</div>
 <div class="title-affiliation">UT Austin</div>
-<div class="title-video"><a href="https://arxiv.org/abs/2607.18516" target="_blank" rel="noopener">Paper (arXiv)</a><span class="title-link-sep">·</span><a href="https://www.youtube.com/watch?v=rxpk1h9rJVc" target="_blank" rel="noopener">▶ Talk video</a></div>
+<div class="title-video"><a href="https://arxiv.org/abs/2607.18516" target="_blank" rel="noopener">Paper (arXiv)</a><span class="title-link-sep">·</span><a href="https://rectifiedflow.github.io/Signed-RF/Signed_RF_NeurIPS2026_poster.pdf" target="_blank" rel="noopener">Poster (NeurIPS 2026)</a><span class="title-link-sep">·</span><a href="https://www.youtube.com/watch?v=rxpk1h9rJVc" target="_blank" rel="noopener">▶ Talk video</a></div>
 <div class="title-contact">Contact: <a href="mailto:liaorl@cs.utexas.edu">liaorl@cs.utexas.edu</a><span class="title-link-sep">·</span><a href="mailto:qiang.liu.research@gmail.com">qiang.liu.research@gmail.com</a></div>
 
 <style>
